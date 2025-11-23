@@ -4,7 +4,7 @@ import com.example.didemoproj.domain.Order;
 import com.example.didemoproj.dto.CreateOrderRequest;
 import com.example.didemoproj.dto.OrderReportRow;
 import com.example.didemoproj.dto.ReportCriteria;
-import com.example.didemoproj.service.OrderService;
+import com.example.didemoproj.service.OrderApplicationService;
 import java.time.LocalDateTime;
 import java.util.List;
 import org.springframework.format.annotation.DateTimeFormat;
@@ -20,9 +20,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping(path = "/orders", produces = MediaType.APPLICATION_JSON_VALUE)
 public class OrderController {
 
-    private final OrderService orderService;
+    private final OrderApplicationService orderService;
 
-    public OrderController(OrderService orderService) {
+    public OrderController(OrderApplicationService orderService) {
         this.orderService = orderService;
     }
 

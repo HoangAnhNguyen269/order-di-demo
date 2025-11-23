@@ -17,9 +17,9 @@ spring:
 server:
   port: 8080
 search:
-  backend: postgres
+  backend: elastic
 report:
-  backend: postgres
+  backend: clickhouse
 elasticsearch:
   url: http://localhost:9200
 clickhouse:
