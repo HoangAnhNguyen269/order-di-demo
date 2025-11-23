@@ -22,7 +22,7 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 @Service
-public class OrderService {
+public class OrderService implements OrderApplicationService {
 
     private final OrderRepository orderRepository;
 
@@ -44,6 +44,7 @@ public class OrderService {
         this.clickHouseDataSource = clickHouseDataSource;
     }
 
+    @Override
     public Order createOrder(CreateOrderRequest req) {
         Order order = new Order();
         order.setCode(req.getCode());
@@ -53,10 +54,12 @@ public class OrderService {
         return orderRepository.save(order);
     }
 
+    @Override
     public List<Order> searchOrders(String keyword) {
         return searchInElastic(keyword);
     }
 
+    @Override
     public List<OrderReportRow> exportReport(ReportCriteria criteria) {
         return exportReportFromClickHouse(criteria);
     }
