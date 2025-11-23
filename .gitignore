@@ -1,0 +1,96 @@
+# ----------------------------------------------------
+# 1. Cấu hình chung của Hệ điều hành (OS) và IDE
+# ----------------------------------------------------
+# MacOS
+.DS_Store
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iws
+*.iml
+*.ipr
+/out/
+/build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+target/
+bin/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+.nb-gradle/
+hs_err_pid*
+
+# ----------------------------------------------------
+# 2. Cấu hình cụ thể cho Java/Maven/Gradle
+# ----------------------------------------------------
+# Java Class Files
+*.class
+
+# Compiled Java sources
+/bin/
+
+# Packaging
+# Các tệp đã đóng gói (JAR, WAR, EAR)
+*.jar
+*.war
+*.ear
+
+# Maven
+# Thư mục chứa các tệp tin được sinh ra (compiled artifacts)
+/target/
+
+# Các tệp tin log
+*.log
+
+# Gradle
+# Thư mục do Gradle sinh ra
+.gradle/
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+/buildSrc/build/
+
+# Các tệp cấu hình Gradle do người dùng tạo
+gradle.properties.local
+settings.gradle.local
+
+# Tệp cache Gradle (thường nằm ở thư mục home của người dùng, nhưng nếu có trong dự án thì nên bỏ qua)
+.gradle-cache/
+
+# ----------------------------------------------------
+# 3. Cấu hình cụ thể cho Spring Boot
+# ----------------------------------------------------
+# Thư mục /logs/ được sinh ra khi sử dụng logback/log4j
+/logs/
+
+# Các tệp cơ sở dữ liệu nhúng (ví dụ: H2, SQLite, Derby)
+# Tuy nhiên, nếu bạn muốn chia sẻ nó trong Git (ví dụ: cho các bài kiểm tra), bạn có thể bỏ dấu #
+*.mv.db
+*.h2.db
+*.sqlite
+
+# Các tệp cấu hình chứa thông tin nhạy cảm (nên dùng biến môi trường thay vì commit)
+# Ví dụ: Mật khẩu, API keys...
+application*.properties.local
+application*.yml.local
+
+# Các tệp báo cáo thử nghiệm được sinh ra
+/test-output/
+
+# ----------------------------------------------------
+# 4. Các tệp tạm thời
+# ----------------------------------------------------
+*~
+#*#
+\#*
+.bak
+.swp

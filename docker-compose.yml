@@ -25,6 +25,9 @@ services:
   clickhouse:
     image: clickhouse/clickhouse-server:24.3
     container_name: demo-clickhouse
+    environment:
+      CLICKHOUSE_PASSWORD: secret123        # đặt pass cho user 'default'
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: 1  # cho phép quản lý access (optional nhưng nên có)
     ports:
       - "8123:8123"
       - "9000:9000"
